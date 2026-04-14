@@ -4,16 +4,13 @@ import Button from './components/common/Button'
 import './assets/styles.css'
 
 function App() {
-  const handleClick = () => {
-    alert('Button clicked!');
-  };
   return (
       <div>
       <Navbar />
       <main>
         <h2>Welcome to MyWebsite</h2>
         <p>This is the main content area.</p>
-         <Button label="Click Me" onClick={handleClick} />
+         <Button label="Click Me" />
       </main>
       <Footer />
     </div>
