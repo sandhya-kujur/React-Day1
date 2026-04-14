@@ -1,0 +1,8 @@
+button {
+    font: inherit;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    background: blue;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
